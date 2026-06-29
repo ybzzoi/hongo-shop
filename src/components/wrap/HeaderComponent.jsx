@@ -3,7 +3,9 @@ import './scss/HeaderComponent.scss';
 import { Outlet, useNavigate } from "react-router-dom";
 import { useSelector, useDispatch } from "react-redux";
 import { logOutAction } from "../../store/signIn";
+// eslint-disable-next-line no-unused-vars
 import axios from "axios";
+// eslint-disable-next-line no-unused-vars
 import { signupUpdateAction } from "../../store/signupUpdate";
 import useCustomA from "./custom/useCustomA";
 

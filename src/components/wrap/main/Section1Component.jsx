@@ -102,6 +102,7 @@ const Section1Component = React.forwardRef((props, ref) => {
     React.useEffect(()=>{
         autoTimer();
         return () => clearInterval(id.current); // 언마운트
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
 

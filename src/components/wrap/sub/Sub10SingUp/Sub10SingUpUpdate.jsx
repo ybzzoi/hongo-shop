@@ -13,6 +13,7 @@ export default function Sub10SingUpUpdate(){
 
 
     // 컨펌모달 리듀서
+    // eslint-disable-next-line no-unused-vars
     const isOpen = useSelector((state)=>state.confirmModal.isOpen)
 
     // 네비게이트
@@ -131,6 +132,7 @@ export default function Sub10SingUpUpdate(){
                    
                     // 3. 가져온 개인정보를 상태변수에 저장한다. => 폼요소에 자동으로 바인딩된다.
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [location.state])
     
 

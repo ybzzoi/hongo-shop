@@ -45,6 +45,7 @@ export default function Sub12NoticeBoardView(){
         .catch()
 
 
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     },[location.state])
 
 
