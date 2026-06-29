@@ -1,0 +1,366 @@
+#sub12NoticeBoardList {
+    margin-top: 70px;
+    width: 100%;    
+    height: auto;
+    background: #fff;
+    #section1 {
+        width: 100%;  
+        padding: 0 0 150px 0;      
+        .top-title {
+            width: 100%;
+            height: 60px;
+            background: #232323;
+            display: flex;
+            align-items: center;
+            .title-container {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;
+                display: flex;
+
+                h2 {
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #fff;
+                    text-transform: uppercase;
+                    text-align: left;
+                    width:auto;
+                    margin: 0 auto 0 0;
+                }
+                span{
+                    margin: 0 0 0 auto;
+                    font-size: 12px;
+                    a {
+                        color: #999;
+                        transition: color 0.3s;
+                        font-weight: 600;
+                        i {
+                            color: #fff;
+                            font-size: 12px;
+                        }
+                        &:hover {
+                            em {
+                                color: #fff;
+                            }
+                        }
+                    }
+                    i {
+                        color: #999;
+                        margin: 0 12px;
+                    }
+                    em {
+                        color: #999;
+                    }
+                }
+            }
+        }         
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            height: auto;
+            padding-top: 80px;
+            .title {
+                width: 100%;
+                padding: 30px 0;
+                h2 {
+                    width: 100%;                    
+                    font-size: 32px;
+                    font-weight: 600;
+                    text-align: left;
+                }
+            }
+            .content {
+                width: 100%;
+                .position-box {
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-end;    
+                    padding: 20px 0;               
+                    font-size: 14px;
+                    color: #555;
+                    align-items: center;
+                    a {                       
+                        
+                        i {
+                            font-size: 15px;
+                            color: #666;
+                            transition: all 0.3s;
+                        }
+                        strong {
+                            font-weight: 400;
+                            color: #888;
+                            transition: all 0.3s;
+                        }
+                        &:hover{
+                                  i,
+                            strong {
+                                color: #c33;
+                            }
+                        }
+                    }
+                    span {
+                        margin: 0 10px;
+                        i {
+                            font-size: 13px;
+                        }
+                    }                       
+                   
+                }
+                .serch-box {
+                    width: 100%;
+                    padding: 20px;                   
+                    background: #f7f7f7;
+                    form {   
+                        display: flex; 
+                        justify-content: flex-end;                    
+                        width: 100%;
+                        div.select{
+                            position: relative;
+                            background: #fff;
+                            select{
+                                position: relative;
+                                z-index: 2;
+                                display: inline-block;
+                                width: 120px;
+                                height: 46px;
+                                border: 1px solid #ddd;
+                                margin-right: 10px;
+                                padding-left: 10px;
+                                outline: 0;
+                                appearance: none;
+                                position: relative;  
+                                background: transparent;                             
+                            }
+                            &::before{
+                                z-index: 1;
+                                content: '\F282';
+                                font-family: 'bootstrap-icons';
+                                position: absolute;
+                                top: 0;
+                                right: 20px;
+                                width: auto;
+                                height: 46px;
+                                color: #232323;
+                                font-size: 15px;
+                                display: flex;
+                                align-items: center;
+                            }
+                        }
+                        input[type='text']{
+                            width: 100%;
+                            max-width: 350px;
+                            height: 46px;
+                            border: 1px solid #ddd;
+                            border-radius: 3px;
+                            background: #fff;
+                            font-size: 16px;
+                            color: #444;
+                            outline-offset: -1px;
+                            outline: 1px solid transparent;
+                            transition: all 0.3s;   
+                            padding: 0 15px;                         
+                            &:focus{
+                                outline-color: #777;
+                            }
+                        }
+                        button {
+                            background: #777;
+                            color: #fff;
+                            border: 2px solid #777;
+                            font-size: 14px;
+                            font-weight: 600;                            
+                            height: 46px;
+                            width: 70px;
+                            margin-left: 10px;
+                            border-radius: 3px;
+                            cursor: pointer;
+                            transition: all 0.3s;
+                            &:hover {
+                                background: #000;
+                                
+                            }
+                        }
+                    }
+                }
+                .notice-list-box {
+                    width: 100%;
+                    padding: 30px 0;
+                    .header{
+                        width: 100%;                        
+                        ul {
+                            width: 100%;
+                            display: flex; 
+                            border-top: 1px solid #000;                          
+                            border-bottom: 1px solid #999;                          
+                            li {   
+                                height: 60px;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                &.col1{
+                                    width: 60px;
+                                }
+                                &.col2{
+                                    width: 80px;
+                                }
+                                &.col3{
+                                    width: 61.404%;
+                                }
+                                &.col4{
+                                    width: 100px;
+                                }
+                                &.col5{
+                                    width: 120px;
+                                }
+                                &.col6{
+                                    width: 80px;
+                                }
+                                h3 {
+                                    font-size: 16px;
+                                    font-weight: 500;   
+                                    color: #232323;                                 
+                                }
+                            }
+                        }
+                    }
+                    .list{
+                        width: 100%;
+                       > ul {
+                        width: 100%;
+                          > li.row {
+                            width: 100%;
+                                ul {
+                                    width: 100%;
+                                    display: flex;                                                             
+                                    border-bottom: 1px solid #ddd;                                        
+                                    li.col {
+                                        height: 55px;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;
+                                        &.col1{
+                                            width: 60px;
+                                            i {
+                                                color: #39c;
+                                                font-size: 17px;
+                                            }
+                                        }
+                                        &.col2{
+                                            width: 80px;
+                                        }
+                                        &.col3{
+                                            width: 61.404%;
+                                            justify-content: flex-start;
+                                            padding-left: 20px;
+                                        }
+                                        &.col4{
+                                            width: 100px;
+                                        }
+                                        &.col5{
+                                            width: 120px;
+                                        }
+                                        &.col6{
+                                            width: 80px;
+                                        }   
+                                        font-size: 14px;                                    
+                                        a {
+                                            width: calc(100% - 40px);
+                                            display: block;
+                                            overflow: hidden;
+                                            white-space: nowrap;
+                                            text-overflow: ellipsis;   
+                                            &:hover {
+                                                text-decoration: underline;
+                                            }                                         
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .footer{
+                        width: 100%;                          
+                        padding: 60px 0 0 0;
+                        .pagenation-box{
+                            width: 100%;  
+                            display: flex;
+                            justify-content: center;
+                            ul {
+                                display: flex;
+                                li {
+                                    a {
+                                        margin: 0 2px;
+                                        font-size: 14px;
+                                        color: #444;
+                                        display: flex;
+                                        width: 45px;
+                                        height: 40px;
+                                        border: 1px solid #999;
+                                        justify-content: center;
+                                        align-items: center;
+                                        transition: all 0.3s;
+                                        background: #fff;
+                                        &:hover {
+                                            border: 1px solid #000;
+                                            color: #000;
+                                        }  
+                                        &.on{
+                                            background: #232323;
+                                            color: #fff;
+                                        }
+                                    }
+                                }
+                            }
+                            button{
+                                margin: 0 2px;
+                                font-size: 14px;
+                                color: #444;
+                                width: 45px;
+                                height: 40px;
+                                border: 1px solid #999;
+                                transition: all 0.3s;
+                                background: #fff;
+                                &.icon1 {
+                                    font-size: 21px;
+                                }
+                                &.icon2 {
+                                    font-size: 16px;
+                                }
+                                &:hover {
+                                    border: 1px solid #000;
+                                    color: #000;
+                                }  
+                                &.on{
+                                    background: #232323;
+                                    color: #fff;
+                                }
+                            }
+                        }
+                        .button-box {
+                            width: 100%; 
+                            text-align: right; 
+                            button {
+                                width: 120px;
+                                height: 50px;
+                                background: #fff;
+                                border: 1px solid #777;
+                                border-radius: 5px;
+                                font-size: 15px;
+                                margin-left: 15px;
+                                cursor: pointer;
+                                transition: all 0.3s;
+                                font-weight: 400;
+                                &:hover {
+                                    background: #f9f9f9;
+                                    border: 1px solid #c33;
+                                    color: #c33;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

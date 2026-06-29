@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+    <!-- GitHub Pages 브라우저라우터 404페이지 디버깅 스크립트 -->
+    <script type="text/javascript">
+      !function(url) {
+        if (url.search[1] === '/') {
+          let decoded = url.search.slice(1).split('&').map(function(e) { 
+            return e.replace(/~and~/g, '&')
+          }).join('?');
+          window.history.replaceState(null, null, 
+            url.pathname.slice(0, -1) + decoded + url.hash
+          );
+        }
+      }(window.location)
+    </script>    
+     <!-- GitHub Pages 브라우저라우터 404페이지 디버깅 스크립트 -->
+
+   
+
+     
+  </head>
+  <body>
+
+    <div id="root"></div>
+
+  </body>
+</html>

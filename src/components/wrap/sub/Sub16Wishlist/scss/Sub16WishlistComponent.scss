@@ -1,0 +1,264 @@
+#sub16WishlistComponent {
+    z-index: 1;
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: 70px;
+    .container {
+        width: 100%;
+        .top-title {
+            width: 100%;
+            height: 60px;
+            background: #232323;
+            display: flex;
+            align-items: center;
+            .title-container {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;
+                display: flex;
+
+                h2 {
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #fff;
+                    text-transform: uppercase;
+                    text-align: left;
+                    width:auto;
+                    margin: 0 auto 0 0;
+                }
+                span{
+                    margin: 0 0 0 auto;
+                    font-size: 12px;
+                    a {
+                        color: #ccc;
+                        transition: color 0.3s;
+                        font-weight: 600;
+                        &:hover {
+                            em{
+                                color: #fff;
+                            }
+                        }
+                    }
+                    i {
+                        color: #ccc;
+                        margin: 0 12px;
+                    }
+                    em {
+                        color: #ccc;
+                    }
+                }
+            }
+        }
+        .content {
+            width: 100%;
+            background: #fff;
+            padding: 80px 0 150px 0;
+            .head-box {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                
+                ul.column-box {
+                    width: 100%;
+                    display: flex;
+                    justify-content: space-between;
+                    li.col {
+                        padding: 0 20px;
+                        &:first-child, 
+                        &:last-child {
+                            padding: 0;
+                            display: flex;
+                            justify-content: center;
+                        }
+                        input[type='checkbox'] {
+                            cursor: pointer;
+                            width:22px;
+                            height:22px;
+                            border:1px solid #ccc;
+                            border-radius: 50%;
+                            background: url(../../../../../../public/images/wish_list/icon_check_off.svg) no-repeat 50% 50%;
+                            background-size: cover;
+                            // 모양변경
+                            appearance: none;
+                            &:hover {                                
+                                border:1px solid #c00;
+                            }
+                            &:checked {
+                                background-image: url(../../../../../../public/images/wish_list/icon_check_on.svg);
+                            }
+                        }                        
+                        h3 {
+                            font-size: 13px;
+                            text-transform: uppercase;
+                            font-weight: 500;
+                            color: #232323;
+                            height: 22px;
+                            display: flex;
+                            align-items: center;
+                        }
+                        &.col1 {width:5%;}
+                        &.col2 {width:20%;}
+                        &.col3 {width:25%;}
+                        &.col4 {width:15%;}
+                        &.col5 {width:15%;}
+                        &.col6 {width:15%;}
+                        &.col7 {width:5%;}
+                    }
+                }
+            }
+            .list-box {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;    
+                border-top: 1px solid #aaa;            
+                border-bottom: 1px solid #aaa;                            
+               > ul {
+                   > li {
+                        padding: 30px 0;
+                        border-bottom: 1px solid #eee;
+                        &:last-child {
+                            border-bottom: 0;
+                        }
+  
+
+                        ul.column-box {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-between;
+                            li.col {
+                                padding: 0 20px;
+                                &:first-child, 
+                                &:last-child {
+                                    padding: 0;
+                                    display: flex;
+                                    justify-content: center;
+                                }
+                                display: flex;
+                                align-items: center;
+                                input[type='checkbox'] {
+                                    cursor: pointer;
+                                    width:22px;
+                                    height:22px;
+                                    border:1px solid #ccc;
+                                    border-radius: 50%;
+                                    background: url(../../../../../../public/images/wish_list/icon_check_off.svg) no-repeat 50% 50%;
+                                    background-size: cover;
+                                    // 모양변경
+                                    appearance: none;
+                                    &:hover {
+                                        border:1px solid #c00;
+                                    }
+                                    &:checked {
+                                        background-image: url(../../../../../../public/images/wish_list/icon_check_on.svg);
+                                    }
+                                }  
+                                a {
+                                    img {                                       
+                                        width: 84px;
+                                    } 
+                                }                     
+                            
+                                h4 {                                    
+                                    font-size: 12px;
+                                    text-transform: uppercase;
+                                    font-weight: 400;                                    
+                                    height: 22px;
+                                    display: flex;
+                                    align-items: center;                                                                       
+                                    a {
+                                        color: #888;
+                                        transition: color 0.3s;
+                                    }                                    
+                                    &:hover {
+                                        a {
+                                        color: #c00;
+                                    }  
+                                    }
+                                }
+                                em {
+                                    cursor: text; 
+                                    color: #999;
+                                    font-size: 14px;
+                                }
+                                strong {
+                                    padding: 7px 20px;
+                                    text-transform: uppercase;
+                                    font-weight: 400;
+                                    color: #77a464;
+                                    border: 1px solid #77a464; 
+                                    cursor: text; 
+                                    font-size: 14px;
+                                }
+                                button {
+                                    width: 135px;
+                                    height: 30px;
+                                    background: #232323;
+                                    color: #fff;
+                                    border: 2px solid #232323;
+                                    border-radius: 0px;   
+                                    text-transform: uppercase;
+                                    font-weight: 400;  
+                                    font-size: 12px; 
+                                    cursor: pointer;
+                                    transition: color 0.3s; 
+                                    &:hover {
+                                        color: #232323;
+                                        background: #fff;
+                                    }                              
+                                }
+                                a {
+                                    &.product-del-btn {
+                                        font-size: 17px;
+                                    }
+                                }
+
+                                &.col1 {width:5%;}
+                                &.col2 {width:20%;}
+                                &.col3 {width:25%;}
+                                &.col4 {width:15%;}
+                                &.col5 {width:15%;}
+                                &.col6 {width:15%;}
+                                &.col7 {width:5%;}
+                            }
+                        }
+                    }
+                }
+                .empty {
+                    width: 100%;
+                    font-size: 17px;
+                    color:#999;
+                    height: 300px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+            }
+            .foot-box {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;   
+                display: flex;
+                justify-content: space-between;
+                padding-top: 30px;
+                button {
+                    font-size: 13px;
+                    font-weight: 600;
+                    color: #232323;
+                    border: 0;
+                    background: #fff;
+                    cursor: pointer;
+                    border-bottom: 2px solid #232323;
+                    padding-bottom: 3px;
+                    transition: color 0.3s;
+                    &:hover {
+                        color: #c00;
+                    }
+                }
+            }
+        }
+    }
+}

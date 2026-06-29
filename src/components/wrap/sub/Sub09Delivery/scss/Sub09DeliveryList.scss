@@ -1,0 +1,208 @@
+#sub09DeliveryList {
+    z-index: 1;
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: 70px;
+    background: #f7f7f7f7;
+    .container {
+        width: 100%;
+        .top-title {
+            width: 100%;
+            height: 60px;
+            background: #232323;
+            display: flex;
+            align-items: center;
+            .title-container {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;
+                display: flex;
+
+                h2 {
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #fff;
+                    text-transform: uppercase;
+                    text-align: left;
+                    width:auto;
+                    margin: 0 auto 0 0;
+                }
+                span{
+                    margin: 0 0 0 auto;
+                    font-size: 12px;
+                    a {
+                        color: #ccc;
+                        transition: color 0.3s;
+                        font-weight: 600;
+                        &:hover {
+                            em{
+                                color: #fff;
+                            }
+                        }
+                    }
+                    i {
+                        color: #ccc;
+                        margin: 0 12px;
+                    }
+                    em {
+                        color: #ccc;
+                    }
+                }
+            }
+        }
+        .content {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 0 150px 0;
+            .head-box {
+                width: 100%;                
+                margin: 0 auto;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                button {
+                    width: 100%;
+                    height: 60px;
+                    background: #fff;
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #c33;
+                    border: 1px solid #ccc;                    
+                    transition: color 0.3s;
+                    cursor: pointer;
+                    border-radius: 5px;                    
+                    &:hover {                        
+                        border: 1px solid #c33;    
+                        background: #c33;
+                        color: #fff;
+                    }
+                }
+            }
+            .list-box {
+                width: 100%;
+                ul {
+                    width: 100%;
+                    li {
+                        width: 100%;
+                        .gap {
+                            width: 100%;
+                            margin: 30px 0;
+                            border: 1px solid #ccc;
+                            border-radius: 10px;
+                            background: #fff;
+                            dl {
+                                width: 100%;  
+                                padding: 40px 60px 0 60px;                         
+                                dt {
+                                    width: 100%;
+                                    height: 70px;
+                                    font-size: 20px;
+                                    font-weight: 600;                                    
+                                    display: flex;
+                                    align-items: center;
+                                    border-top: 1px solid #ccc;  
+                                    padding-left: 130px;
+                                    position: relative;
+                                    em {
+                                        position: absolute;
+                                        left: 0;
+                                        top: 0;
+                                        height: 100%;
+                                        font-size: 20px;;
+                                        font-weight: 500;
+                                        color: #232323;
+                                        display: flex;
+                                        align-items: center;
+                                    }
+                                }
+                                dd {
+                                    width: 100%;
+                                    height: 37px;
+                                    font-size: 14px;                                    
+                                    border-top: 1px solid #eee;
+                                    display: flex;
+                                    align-items: center;
+                                    padding-left: 130px;
+                                    position: relative;
+                                    em {
+                                        position: absolute;
+                                        left: 0;
+                                        top: 0;
+                                        height: 100%;
+                                        font-size: 15px;
+                                        font-weight: 500;
+                                        color: #232323;
+                                        display: flex;
+                                        align-items: center;
+                                    }
+                                    i {
+                                        font-size: 20px;
+                                        color: #c09;
+                                    }
+                                    strong {                                        
+                                        color: #c09;
+                                        margin-left: 10px;
+                                    }
+                                    &:last-child {
+                                        border-bottom: 1px solid #ccc;
+                                    }
+                                }
+                            }
+                            .button-box {
+                                height: 100px;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;                                
+                                button {
+                                    margin: 0 10px;
+                                    width: 120px;
+                                    height: 50px;
+                                    background: #fff;
+                                    font-size: 16px;
+                                    font-weight: 600;
+                                    color: #232323;
+                                    border: 1px solid #232323;                    
+                                    transition: color 0.3s;
+                                    cursor: pointer;
+                                    border-radius: 5px;
+                                    transition: all 0.3s;
+                                    color: #777;
+                                    border: 1px solid  #777;                                     
+                                    &:hover {                        
+                                        background-color: #232323;
+                                        color: #fff;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }              
+            }
+            .foot-box {
+                width: 100%; 
+                display: flex;
+                justify-content: space-between;
+                padding-top: 50px;
+                button {
+                    width: 100%;
+                    height: 60px;
+                    background: #fff;
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #c33;
+                    border: 1px solid #ccc;                    
+                    transition: color 0.3s;
+                    cursor: pointer;
+                    border-radius: 5px;                    
+                    &:hover {                        
+                        border: 1px solid #c33;    
+                        background: #c33;
+                        color: #fff;
+                    }
+                }
+            }
+        }
+    }
+}

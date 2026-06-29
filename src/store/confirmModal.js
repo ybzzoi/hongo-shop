@@ -1,0 +1,25 @@
+import { createSlice } from "@reduxjs/toolkit";
+
+const confirmModal = createSlice({
+    name:'컨펌 모달',
+    initialState: {
+        메시지: '',
+        isOpen: false,  // 모달 열기, 닫기
+        isYesNo: false, // false 이면 OK(확인) 버튼 기본 || true이면 YES(예) / NO(아니오)
+        
+        isYes: false    // false 아니오, true 예
+    },
+    reducers: {
+        confirmModalAction(state, action){
+            state.메시지 = action.payload.메시지 
+            state.isOpen = action.payload.isOpen 
+            state.isYesNo = action.payload.isYesNo
+        },
+        confirmModalYesNoAction(state, action){
+            state.isYes = action.payload  // false 아니오, true 예 버튼 구현
+        } 
+    }
+})
+
+export default confirmModal.reducer;
+export const {confirmModalAction, confirmModalYesNoAction} = confirmModal.actions;

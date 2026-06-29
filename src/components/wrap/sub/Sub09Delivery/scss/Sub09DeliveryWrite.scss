@@ -1,0 +1,541 @@
+#sub09DeliveryUpdate,
+#sub09DeliveryWrite {
+    z-index: 1;
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: 70px;
+    background: #fff;
+    .container {
+        width: 100%;
+        .top-title {
+            width: 100%;
+            height: 60px;
+            background: #232323;
+            display: flex;
+            align-items: center;
+            .title-container {
+                width: 100%;
+                max-width: 1140px;
+                margin: 0 auto;
+                display: flex;
+
+                h2 {
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #fff;
+                    text-transform: uppercase;
+                    text-align: left;
+                    width:auto;
+                    margin: 0 auto 0 0;
+                }
+                span{
+                    margin: 0 0 0 auto;
+                    font-size: 12px;
+                    a {
+                        color: #ccc;
+                        transition: color 0.3s;
+                        font-weight: 600;
+                        &:hover {
+                            em{
+                                color: #fff;
+                            }
+                        }
+                    }
+                    i {
+                        color: #ccc;
+                        margin: 0 12px;
+                    }
+                    em {
+                        color: #ccc;
+                    }
+                }
+            }
+        }
+        .content {
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 80px 0 150px 0;
+            // form {
+            //      width: 100%;
+            //     ul {
+            //          width: 100%;
+            //         li {
+            //              width: 100%;
+            //             .gap {
+            //                 width: 100%;
+            //                 position: relative;
+            //                 width: 100%;
+            //                 padding: 0;
+            //                 label {
+            //                     width: auto;
+            //                     height: 46px;
+            //                     font-size: 14px;
+            //                     display: flex;
+            //                     align-items: center;
+            //                     justify-content: flex-start;
+            //                     i {
+            //                         color: #c00;
+            //                         font-weight: 500;
+            //                         margin-left: 3px;
+            //                     }
+            //                     strong {                                        
+            //                         color: #333;
+            //                         font-weight: 500;
+            //                     }
+            //                 }
+            //                 input[type='text'],
+            //                 input[type='password'] {
+            //                     width: 100%;
+            //                     height: 46px;
+            //                     border: 1px solid #ccc;
+            //                     background: #fff;
+            //                     outline-offset: -1px;
+            //                     outline: 1px solid transparent;
+            //                     transition: all 0.3s;
+            //                     padding: 0 15px;
+            //                     border-radius: 3px;
+            //                     font-size: 16px;
+            //                     &:focus {
+            //                         outline-color: #444;
+            //                     }
+            //                     &::placeholder {
+            //                         color: #aaa;
+            //                     }
+            //                 }
+            //             }
+            //             &.row7{
+            //                 .gap {
+            //                     a {
+            //                         display: flex;
+            //                         align-items: center;
+            //                         justify-content: center;
+            //                         width: 100%;
+            //                         height: 46px;
+            //                         border: 1px solid rgb(27, 101, 133);
+            //                         background: #fff;
+            //                         outline-offset: -1px;
+            //                         transition: all 0.3s;
+            //                         padding: 0 15px;
+            //                         border-radius: 3px;
+            //                         font-size: 16px;
+            //                         color: rgb(27, 101, 133); 
+                                    
+            //                         i {
+            //                             font-size: 13px;
+            //                             color: rgb(27, 101, 133); 
+            //                         }
+            //                         span {
+            //                             margin-left: 5px;                                                                                       
+            //                         }
+            //                         &:hover {
+            //                             color: #000;
+            //                             border-color: #777;
+            //                         }
+            //                     }
+
+            //                     button {             
+            //                         cursor: pointer;
+            //                         position: relative;
+            //                         left: 0;
+            //                         top: 0;
+            //                         width: 120px;
+            //                         height: 46px;
+            //                         border: 1px solid rgb(27, 101, 133);
+            //                         background: #fff;
+            //                         border-radius: 3px;
+            //                         font-size: 15px;
+            //                         color: rgb(27, 101, 133);
+            //                         transition: all 0.3s;
+            //                         &:hover {
+            //                             color: #000;
+            //                         }
+                                
+            //                         i {
+            //                             font-size: 12px;
+            //                             color: rgb(27, 101, 133); 
+            //                         }
+            //                     }
+            //                     &.address-completed2{                                        
+            //                         margin-top: 20px;                                        
+            //                     }
+            //                 }
+            //             }
+            //         }
+            //     }
+            // }
+            form {
+                width: 100%;
+                > ul {
+                    width: 100%;
+                    > li {
+                        width: 100%;
+                        padding: 10px 20px;
+                        .gap {
+                            position: relative;
+                            width: 100%;
+                            padding: 0 130px 0 137px;
+                            label {
+                                position: absolute;
+                                left: 0;
+                                top: 0;
+                                width: 137px;
+                                height: 46px;
+                                font-size: 14px;
+                                display: flex;
+                                align-items: center;
+                                justify-content: flex-start;
+                                i {
+                                    color: #c00;
+                                    font-weight: 500;
+                                    margin-left: 3px;
+                                }
+                                strong {                                        
+                                    color: #333;
+                                    font-weight: 500;
+                                }
+                            }
+                            input[type='text'],
+                            input[type='password'] {
+                                width: 100%;
+                                height: 46px;
+                                border: 1px solid #ccc;
+                                background: #fff;
+                                outline-offset: -1px;
+                                outline: 1px solid transparent;
+                                transition: all 0.3s;
+                                padding: 0 15px;
+                                border-radius: 3px;
+                                font-size: 16px;
+                                &:focus {
+                                    outline-color: #444;
+                                }
+                                &::placeholder {
+                                    color: #aaa;
+                                }
+                            }
+                            input[type='checkbox']{
+                                appearance: none;
+                                color: transparent;
+                                background: transparent;
+                                width: 24px;
+                                height: 24px;  
+                                position: relative;                                                     
+                                &::after {
+                                    content: '\F633';
+                                    font-family: 'bootstrap-icons';
+                                    appearance: none;
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                    width: 100%;
+                                    height: 100%;
+                                    border: 1px solid #aaa;
+                                    border-radius: 2px;
+                                    color: #ddd;
+                                    font-size: 18px;
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                }
+                                &:checked {
+                                    &::after {
+                                        color: #fff;
+                                        background: rgb(27, 101, 133);
+                                    }
+                                }
+                            }                            
+                            button {
+                                cursor: pointer;
+                                position: absolute;
+                                right: 0;
+                                top: 0;
+                                width: 120px;
+                                height: 46px;
+                                border: 1px solid rgb(27, 101, 133);
+                                background: #fff;
+                                border-radius: 3px;
+                                font-size: 15px;
+                                color: rgb(27, 101, 133);
+                                transition: all 0.3s;
+                                &:hover {
+                                    color: #000;
+                                }
+                            }
+                            p {
+                                font-size: 13px;
+                                color: #c00;
+                                margin-top: 10px;
+                                padding-left: 3px;
+                                line-height: 140%;
+                            }
+                            &.checkbox{
+                                display: flex;
+                                align-items: center;
+                                height: 46px;
+                            }
+                        }
+                        &.row6 { // 휴대폰
+                            .gap {
+                                &:first-child{
+                                    button {
+                                        &.on{
+                                        color: #ccc;
+                                        border: 1px solid #ccc;                                            
+                                        } 
+                                    }
+                                }
+                                &:last-child{
+                                    position: relative;
+                                    margin-top: 20px;
+                                    .timer-box {
+                                        position: absolute;
+                                        top:0;
+                                        right: 150px;
+                                        width: 42px;
+                                        height: 46px;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: space-between;
+                                        white-space: nowrap;
+                                        color: #f03f40;                                            
+                                        span {
+                                            font-size: 14px;
+                                            font-weight: 500;
+                                        }
+                                        i {
+                                            font-size: 15px;
+                                            transform: translateY(-1.2px);
+                                        }
+                                    }
+                                    p {
+                                        color:#777;
+                                        font-size: 12px;
+                                    }
+                                }
+
+                            }
+                        }
+                        &.row7{
+                            .gap {
+                                a {
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                    width: 100%;
+                                    height: 46px;
+                                    border: 1px solid rgb(27, 101, 133);
+                                    background: #fff;
+                                    outline-offset: -1px;
+                                    transition: all 0.3s;
+                                    padding: 0 15px;
+                                    border-radius: 3px;
+                                    font-size: 16px;
+                                    color: rgb(27, 101, 133); 
+                                    
+                                    i {
+                                        font-size: 13px;
+                                        color: rgb(27, 101, 133); 
+                                    }
+                                    span {
+                                        margin-left: 5px;                                                                                       
+                                    }
+                                    &:hover {
+                                        color: #000;
+                                        border-color: #777;
+                                    }
+                                }
+
+                                button {
+                                    i {
+                                        font-size: 12px;
+                                        color: rgb(27, 101, 133); 
+                                    }
+                                }
+                                &.address-post{                                        
+                                    margin-bottom: 20px;  
+                                    input {
+                                        width: 80px;
+                                    }                                      
+                                }
+                                &.address-completed2{                                        
+                                    margin-top: 20px;                                        
+                                }
+                            }
+                        }
+                        &.row8{
+                            .gap {
+                                .gender-box {
+                                    width: 100%;
+                                    height: 46px;
+                                    display: flex;
+                                    justify-content: space-between;
+                                    align-items: center;
+                                    label {
+                                        width: auto;
+                                        height: auto;
+                                        position: relative;
+                                    }
+                                    input[type='radio']{
+                                        appearance: none;
+                                        width: 24px;
+                                        height: 24px;
+                                        border: 1px solid #888;
+                                        border-radius: 50%;
+                                        &:checked {
+                                            border: 6px solid rgb(27, 101, 133);
+                                        }
+                                    }
+                                    em {
+                                        margin-left: 10px;
+                                        font-size: 15px;
+                                    }
+                                }
+                            }
+                        }
+                        &.row9{
+                            .gap {
+                                .birth-box{
+                                    width: 100%;
+                                    height: 46px;
+                                    border: 1px solid #ccc;
+                                    border-radius: 3px;
+                                    background: #fff;
+                                    ul {
+                                        width: 100%;
+                                        height: 100%;
+                                        display: flex;
+                                        padding: 0 20px;
+                                        li {  
+                                            height: 100%;
+                                            display: flex;
+                                            align-items: center;                                              
+                                            input[type='text'] {
+                                                height: 100%;
+                                                text-align: center;
+                                                border: 0;
+                                                outline: 0;
+                                                &:focus {
+                                                    outline: 0;
+                                                }
+                                                &::placeholder {
+                                                    font-size: 14px;
+                                                }
+                                            }
+                                            i {
+                                                margin: 0 10px;
+                                                color: #aaa;
+                                            }
+                                        }
+                                    }
+                                }      
+                            }
+                        }
+                        &.line {
+                            height: 1px;
+                            background: #444;
+                            padding: 0;
+                            margin: 2% 0;                                
+                        }
+                        &.block2 {
+                            .gap {
+                                // padding: 0 130px 0 137px;
+                                padding-right: 0;
+                                .check-box{
+                                    width: 100%;
+                                    ul {
+                                        width: 100%;
+                                        li {
+                                            width: 100%;
+                                            padding: 7px 0;
+                                            margin: 0;
+                                            
+                                            label {
+                                                width: auto;
+                                                height: auto;
+                                                position: relative;
+                                                display: inline-block;
+                                                input[type='checkbox']{
+                                                    appearance: none;
+                                                    color: transparent;
+                                                    background: transparent;
+                                                    width: 24px;
+                                                    height: 24px;  
+                                                    position: relative;                                                     
+                                                    &::after {
+                                                        content: '\F633';
+                                                        font-family: 'bootstrap-icons';
+                                                        appearance: none;
+                                                        position: absolute;
+                                                        top: 0;
+                                                        left: 0;
+                                                        width: 100%;
+                                                        height: 100%;
+                                                        border: 1px solid #aaa;
+                                                        border-radius: 50%;
+                                                        color: #ddd;
+                                                        font-size: 18px;
+                                                        display: flex;
+                                                        align-items: center;
+                                                        justify-content: center;
+                                                    }
+                                                    &:checked {
+                                                        &::after {
+                                                            color: #fff;
+                                                            background: rgb(27, 101, 133);
+                                                        }
+                                                    }
+                                                }
+                                                em {margin-left: 10px;}
+                                            }
+                                            p {
+                                                margin:0;
+                                                padding-left: 35px;
+                                                color:#777;
+                                                font-size: 12px;
+                                            }
+                                            &.sns {
+                                                padding-left: 30px;
+                                                label {
+                                                    &:nth-child(2){
+                                                        margin-left: 30px;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .button-box {
+                    width: 100%;
+                    padding-top: 50px;
+                    text-align: center;
+                    &.update{
+                        padding: 100px 0 50px 0;
+                    }
+                    button {
+                        width: 200px;
+                        height: 50px;
+                        background: rgb(27, 101, 133);
+                        color: #fff;
+                        font-size: 15px;
+                        font-weight: 500;
+                        border: 2px solid rgb(27, 101, 133);
+                        transition: all 0.3s;
+                        border-radius: 3px;
+                        cursor: pointer;
+                        &:hover {
+                                background: #fff;
+                            color: rgb(27, 101, 133);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,1184 @@
+#wrap {
+    #header {
+        z-index: 3;
+        width: 100%;
+        height: 70px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: #fff;
+        border-bottom: 1px solid rgba(0,0,0, 0.1);
+        padding: 0 35px;
+        box-shadow: 0 3px 6px 0 rgba(0,0,0, 0.08);
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center; // 수직정렬은 높이가 설정되어야 한다.
+        
+        // transition: all 3s ease-in;
+        // transition: all 3000ms ease-in;
+
+        // transition: all 0.6s ease-in;
+        transition: all 600ms ease-in;
+        // 스크롤 아래로 
+        &.on {
+            top: -70px;
+        }
+        &.bg {
+            background: transparent; // 배경 투명하게 변경
+            top: 0;
+            box-shadow: 0 0 0 0 rgba(0,0,0, 0.08);
+        }
+
+        // 로고
+        .left {
+            h1 {
+                a {
+                    transition: all 0.3s;
+                    img {
+                        width: auto;
+                    }
+                    &:hover{
+                        opacity: 0.6;
+                    }
+                }
+            }
+        }
+        
+        // GNB
+        .center {
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;            
+            #gnb {
+                height: 100%;
+                > ul {
+                    height: 100%;
+                    display: flex;
+                    > li {
+                        height: 100%;
+                        padding: 0 20px;
+                        // blog 블로그
+                        &:nth-child(5){
+                            position: relative;
+                        }
+                        // 메인버튼
+                        > a {    
+                            display: flex;
+                            height: 100%;   
+                            align-items: center; 
+                            justify-content: center;                    
+                            span {
+                                overflow: hidden;
+                                width:100%;
+                                display: block;
+                                font-size: 13px;
+                                font-weight: 500;
+                                color: #232323;
+                                padding-bottom: 4px;
+                                position: relative;
+                                // text-decoration: underline;                                
+                                // text-underline-offset: 5px;
+                                &::after {
+                                    content: '';
+                                    position: absolute;
+                                    left: 0;
+                                    bottom: 0;
+                                    display: block;
+                                    width: 100%;
+                                    height: 1px;
+                                    background: #000;
+                                    animation: ani-1 0.6s forwards; /* 마우스 아웃하면 우측으로 부드럽게 사라짐 */
+                                }
+                                @keyframes ani-1 {
+                                      0% {left:   0%}
+                                    100% {left: 100%}  /* 우측으로 사라짐 */
+                                }
+                            }  
+                            &:hover {
+                                span {
+                                    &::after {
+                                        animation: ani-2 0.3s forwards;
+                                    }
+                                    @keyframes ani-2 {
+                                          0% {left:-100%} 
+                                        100% {left:   0%} /* 좌측에서 부드럽게 나타남 */
+                                    }
+                                }
+                            }                         
+                            &.on { // 메인버튼 효과 이벤트 
+                                span {
+                                    &::after {
+                                        animation: ani-2 0.3s forwards;
+                                    }
+                                    @keyframes ani-2 {
+                                          0% {left:-100%} 
+                                        100% {left:   0%} /* 좌측에서 부드럽게 나타남 */
+                                    }
+                                }
+                            }                         
+                        }
+
+                        // 서브메뉴
+                        .sub {
+                            position: absolute;
+                            top: 69px;
+                            left: 0;
+                            width: 100%;
+                            background: #141414;
+                            height: 0;  // 슬라이드 업 slideUp(0)
+                            opacity: 0;
+                            overflow: hidden;
+                            transition: all 0s ease-in-out;
+
+                            &.sub1.on {
+                                transition: all 0.3s ease-in-out;
+                                height: 775.156px;  // 슬라이드 업 slideDown(300)
+                                opacity: 1;
+                            }
+                            &.sub2.on {
+                                transition: all 0.3s ease-in-out;
+                                height: 663.875px; 
+                                opacity: 1;
+                            }
+                            &.sub3.on {
+                                transition: all 0.3s ease-in-out;
+                                height: 457.203px; 
+                                opacity: 1;
+                            }
+                            &.sub4.on {
+                                transition: all 0.3s ease-in-out;
+                                height: 476.656px;
+                                opacity: 1;
+                            }
+                            &.sub5 {
+                                width: 180px;
+                                &.on{
+                                    transition: all 0.3s ease-in-out;
+                                    height: 370px;   
+                                    opacity: 1; 
+                                    overflow: visible;  // 모든 서브메뉴는 오버플로우 숨김
+                                                        // 그러나 서브5 서브서브가 있어서 보여라
+                                }
+                            }
+                            &.sub6.on {  // 서브4 공용
+                                transition: all 0.3s ease-in-out;
+                                height: 476.656px; 
+                                opacity: 1;
+                            }
+                            &.sub7.on {  // 서브4 공용
+                                transition: all 0.3s ease-in-out;
+                                height: 386.656px; 
+                                opacity: 1;
+                            }
+                            .container {
+                                width: 100%;
+                                max-width: 15px + 1140px + 15px;
+                                margin: 0 auto;
+
+                                // 서브1 ul
+                                ul.sub1-ul {
+                                     width: 100%;
+                                     display: flex;
+                                     flex-flow: row wrap;
+                                     padding: 30px 0;
+                                    > li {
+                                         width: calc(100% / 4);
+                                        > a {
+                                            display: block;
+                                            width: calc(100% - 15px - 15px);
+                                            margin: 0 15px;
+                                            padding: 30px 0;
+                                            text-align: center;
+                                            img {
+                                                width: 100%;
+                                                transition: transform 0.3s;
+                                            }                                        
+                                            strong {
+                                                font-size: 13px;
+                                                font-weight: 500;
+                                                color: #fff;
+                                                padding-top: 25px;
+                                                display: block;
+                                                transition: opacity 0.3s;
+                                            }
+                                            &:hover {
+                                                img {
+                                                    transform: scale(0.95);
+                                                } 
+                                                strong {
+                                                    opacity: 0.6;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+
+                                // 서브2 2-1 4칸  2-2 3칸
+                                .sub2-row1 {
+                                    width: 100%;
+                                    padding: 60px 0 30px 0;
+                                    > ul {
+                                        width: 100%;
+                                        display: flex;
+                                        > li {
+                                            width: calc(100% / 4);
+                                            border-right: 1px solid #333;
+                                            &:last-child {
+                                                border-right: 0;                                                
+                                            }
+                                            > dl {
+                                                width: calc(100% - 30px);
+                                                margin: 0 15px;
+                                                > dt {
+                                                    width: 100%;  
+                                                    padding-bottom: 12px;                                                  
+                                                    strong {
+                                                        color: #fff;
+                                                    }
+                                                }
+                                                > dd {
+                                                    width: 100%;
+                                                    padding: 5px 0;
+                                                    a {
+                                                        color: #8d8d8d;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                .sub2-row2 {
+                                    width: 100%;
+                                    padding: 30px 0 60px 0;
+                                    > ul {
+                                        width: 100%;
+                                        display: flex;
+                                        > li {
+                                            width: calc(100% / 3);
+                                           > a {
+                                                display: block;
+                                                width: calc(100% - 30px);
+                                                margin: 0 15px;
+                                                img {
+                                                    width: 100%;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+
+                                .sub3-ul {
+                                    width: 100%;
+                                    display: flex;
+                                    padding: 60px 0;
+                                    > li {
+                                        width: calc(100% / 4);
+                                        border-right: 1px solid #303030;
+                                        padding: 0 15px;
+                                        &:nth-child(1) {
+                                            dl {
+                                                dt {
+                                                    padding-bottom: 12px;
+                                                    strong {
+                                                        font-size: 13px;
+                                                        color: #fff; 
+                                                        font-weight: 500;
+                                                        
+                                                    }                                                    
+                                                }
+                                                dd {
+                                                    padding: 9px 0;
+                                                    a {
+                                                        img {
+                                                            width: 32px;
+                                                            height: 32px;
+                                                            border-radius: 50%;
+                                                        }
+                                                        span {
+                                                            color: #8d8d8d;
+                                                            font-size: 12px;
+                                                            font-weight: 500;
+                                                            transition: color 0.3s;
+                                                            margin-left: 15px;
+                                                        }
+                                                        &:hover {
+                                                           span {
+                                                                color: #fff;
+                                                            } 
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        &:nth-child(2) {                                            
+                                            dl {
+                                                width: 100%;
+                                                dt {
+                                                    padding-bottom: 12px;
+                                                    strong {
+                                                        font-size: 13px;
+                                                        color: #fff; 
+                                                        font-weight: 500;                                                        
+                                                    }   
+                                                }
+                                                dd {
+                                                    width:100%;
+                                                    padding: 15px;
+                                                    background: #232323;
+                                                    margin: 15px 0;
+                                                    display: flex;
+                                                    .left {
+                                                        width: 42px;
+                                                        a {
+                                                            display: block;
+                                                            width: 100%;
+                                                            img {
+                                                                width: 100%;
+                                                            }
+                                                        }
+                                                    }
+                                                    .right {
+                                                        padding-left: 15px;
+                                                        width: calc(100% - 42px);
+                                                        ul {
+                                                            width: 100%;
+                                                            li {
+                                                                width: 100%;
+                                                                line-height: 120%;
+                                                                a {
+                                                                    display: block;
+                                                                    width: 100%;
+                                                                    font-size: 12px;
+                                                                    color: #8d8d8d;
+                                                                    transition: color 0.3s;
+                                                                    &:hover {
+                                                                        color: #fff;
+                                                                    }
+                                                                }
+                                                                span {
+                                                                   color: #fd9d38;
+                                                                   font-size: 12px;
+                                                                }
+                                                                em {
+                                                                    color: #8d8d8d;
+                                                                    font-size: 11px;
+                                                                    text-decoration: line-through;
+                                                                }
+                                                                strong {
+                                                                    color: #8d8d8d;
+                                                                    font-size: 11px;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        &:nth-child(3),
+                                        &:nth-child(4) {
+                                            a {
+                                                width: auto;
+                                                display: block;
+                                                margin: 0 15px;
+                                                img {
+                                                    width: 100%;
+                                                    transition: all 0.3s;
+                                                }
+                                                &:hover {
+                                                    img {
+                                                        transform: scale(0.95);
+                                                        filter: brightness(70%);
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }    
+
+                                .sub4-ul {
+                                    display: flex;
+                                    padding: 60px 0;
+                                    > li {
+                                        width: calc(100% / 4);
+                                        padding: 0 15px;
+                                        border-right: 1px solid #303030;
+                                        &:last-child {
+                                            border-right: 0;
+                                        }
+
+                                        dl {
+                                            width: 100%;
+                                            dt {
+                                                width: 100%;
+                                                padding-bottom: 12px;
+                                                strong {
+                                                    font-size: 13px;
+                                                    color: #fff; 
+                                                    font-weight: 500;   
+                                                }
+                                            }
+                                            dd  {
+                                                width: 100%;
+                                                padding: 9px 0;
+                                                a {
+                                                    width: 100%;
+                                                    display: block;
+                                                    font-size: 12px;
+                                                    color: #8d8d8d;
+                                                    transition: color 0.3s;
+                                                    &:hover {
+                                                        color: #fff;
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        > a {
+                                            width: 100%;
+                                            display: block;
+                                            padding: 0 15px;
+                                            img {
+                                                width: 100%;
+                                                transition: all 0.3s;
+                                            }
+                                            &:hover {
+                                                 img {
+                                                    filter: brightness(70%);
+                                                    transform: scale(0.95);
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+
+                                .sub5-ul {
+                                    width: 100%;
+                                    padding: 20px 0;
+                                    > li {
+                                        width: 100%;
+                                        padding: 9px 0;
+                                        position: relative;
+                                        > a{
+                                            display: flex;
+                                            width: 100%;
+                                            padding: 0 22px;
+                                            font-size: 12px;
+                                            color: #8d8d8d;
+                                            transition: color 0.3s;
+                                            &:hover {
+                                                color: #fff;
+                                            }
+                                        }
+                                        &.sub-sub-line {
+                                             a{ 
+                                                justify-content: space-between;
+                                                i {
+                                                    color: #8d8d8d;
+                                                    font-size: 10px;   
+                                                    transition: color 0.3s;                                                
+                                                }
+                                                &:hover {
+                                                     i {
+                                                        color: #fff;                                              
+                                                    }
+                                                }
+                                             }
+                                        }
+
+                                        .sub-sub {
+                                            background: #141414;                                        
+                                            width: 180px;
+                                            position: absolute;
+                                            top: -20px;
+                                            left: 100%;
+                                            display: none;
+                                            margin-left: 1px;
+                                            &.sub5-sub1.on {display: block;}
+                                            &.sub5-sub2.on {display: block;}
+                                            &.sub5-sub3.on {display: block;}
+                                            .container {
+                                                width: 100%;
+                                                > ul {
+                                                    width: 100%;
+                                                    padding: 20px 0;
+                                                    > li {
+                                                         width: 100%;
+                                                         padding: 9px 0;
+                                                        > a {
+                                                            display: block;
+                                                            width: 100%;
+                                                            font-size: 12px;
+                                                            color: #8d8d8d;
+                                                            transition: color 0.3s;
+                                                            padding: 0 22px;
+                                                            &:hover {
+                                                                color: #fff;
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    } 
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .mobile-btn {
+                display: none;
+                width: 16px;
+                height: 14px;
+                position: relative;
+                z-index: 3;
+                i {
+                    width: 100%;
+                    height: 2px;
+                    background: rgba(0,0,0, 1);
+                    position: absolute;
+                    left: 0;
+                    transition: all 0.3s ease-in-out;
+                    &:nth-child(1){
+                        top: 0;
+                    }
+                    &:nth-child(2){
+                        top: 50%;
+                        margin-top: -1px;
+                    }
+                    &:nth-child(3){
+                        bottom: 0;
+                    }
+                }
+
+                &.on {
+                    i {
+                        &:nth-child(1){
+                            top: 50%;
+                            margin-top: -1px;
+                            transform: rotate(45deg);
+                        }
+                        &:nth-child(2){
+                            display: none;
+                        }
+                        &:nth-child(3){
+                            bottom: 50%;
+                            margin-bottom: -1px;
+                            transform: rotate(-45deg);
+                        }
+                    }
+                }
+            }
+        }
+
+        // aside
+        .right {
+            #aside {
+                ul {
+                    display: flex;
+                    li {
+                        margin-left: 13px;
+                        a {
+                            color:#555;
+                            transition: all 0.3s;
+                            white-space: nowrap;            
+                            i {
+                                font-size: 15px;
+                            }
+                            &:hover {
+                                color: #000;
+                            }
+                        }
+                        &.member{
+                            a {
+                                font-size: 12px;
+                            }
+                        }  
+                        &.icon.search{
+                             a {
+                                i {
+                                    font-size: 15px;
+                                }
+                            }
+                        }  
+                        
+                        &.icon.cart {
+                            position: relative;
+                            a {
+                                position: relative;
+                                z-index: 1;
+                            }
+                            strong {
+                                z-index: 2;
+                                position: absolute;
+                                top:-8px;
+                                right: -15px;
+                                width: 17px;
+                                height: 17px;
+                                background: #39c;
+                                border-radius: 50%;
+                                color: #fff;
+                                font-size: 14px;
+                                font-weight: 500;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                            }
+                        }
+                    }                    
+                }
+            }
+        }
+
+
+    }
+
+    @media all and (max-width: 991px) {
+         #header {
+            padding: 0 15px;
+            .center{
+                justify-content: flex-end;
+                #gnb {
+                    position: absolute; // 조상 포지션 영역 HEADER 박스
+                    top: 70px;
+                    left: 0;
+                    width: 100%;
+                    height: 0;
+                    background: rgba(0, 0, 0, 1);
+                    // display: none;
+                    transition: height 0s ease-in-out;
+                    overflow-y: auto; // 메인메뉴 높이는 고정 350픽셀 고정 => 서브메뉴 내용 나오면 => 스크롤바 자동생성                     
+                    > ul {
+                        height: auto;
+                        display: flex;
+                        flex-flow: row wrap;
+                        > li {
+                            width: 100%;
+                            height: auto;
+                            padding: 0 20px;
+                            padding: 0;
+                            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+                            // blog 블로그
+                            &:nth-child(5){
+                                position: relative;
+                            }
+                            // 메인버튼
+                            > a {    
+                                display: flex;
+                                width: 100%;
+                                height: 100%;   
+                                height: 50px;   
+                                align-items: center; 
+                                justify-content: center;
+                                background: rgba(0,0,0, 1);                 
+                                padding: 0 20px;
+                                span {
+                                    overflow: hidden;
+                                    width:100%;
+                                    display: block;
+                                    font-size: 13px;
+                                    font-weight: 500;
+                                    color: #232323;
+                                    color: #fff;
+                                    padding-bottom: 4px;
+                                    position: relative;
+                                    text-transform: uppercase;
+                                    // text-decoration: underline;                                
+                                    // text-underline-offset: 5px;
+                                    &::after {
+                                        content: '';
+                                        position: absolute;
+                                        left: 0;
+                                        bottom: 0;
+                                        display: block;
+                                        width: 100%;
+                                        height: 1px;
+                                        background: #000;
+                                        animation: ani-1 0.6s forwards; /* 마우스 아웃하면 우측으로 부드럽게 사라짐 */
+                                    }
+                                    @keyframes ani-1 {
+                                        0% {left:   0%}
+                                        100% {left: 100%}  /* 우측으로 사라짐 */
+                                    }
+                                }  
+                                &:hover {
+                                    span {
+                                        &::after {
+                                            animation: ani-2 0.3s forwards;
+                                        }
+                                        @keyframes ani-2 {
+                                            0% {left:-100%} 
+                                            100% {left:   0%} /* 좌측에서 부드럽게 나타남 */
+                                        }
+                                    }
+                                }                         
+                                &.on { // 메인버튼 효과 이벤트 
+                                    span {
+                                        &::after {
+                                            animation: ani-2 0.3s forwards;
+                                        }
+                                        @keyframes ani-2 {
+                                            0% {left:-100%} 
+                                            100% {left:   0%} /* 좌측에서 부드럽게 나타남 */
+                                        }
+                                    }
+                                }                         
+                            }
+
+                            // 서브메뉴
+                            .sub {
+                                position: absolute;
+                                position: relative;
+                                top: 69px;
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+                                background: #141414;
+                                height: 0;  // 슬라이드 업 slideUp(0)
+                                // height: auto;  // 슬라이드 업 slideUp(0)
+                                opacity: 0;
+                                opacity: 1;
+                                overflow: hidden;
+                                transition: all 0s ease-in-out;
+                                // display: block; 
+                                &.sub1.on {
+                                    transition: all 0.3s ease-in-out;
+                                    height: 321px;  // 슬라이드 업 slideDown(300)
+                                }
+                                &.sub2.on {
+                                    transition: all 0.3s ease-in-out;
+                                    height: 1384.09px; 
+                                }
+                                &.sub3.on {
+                                    transition: all 0.3s ease-in-out;
+                                    height: 732.859px; 
+                                }
+                                &.sub4.on {
+                                    transition: all 0.3s ease-in-out;
+                                    height: 1027.970px;
+                                }
+                                &.sub5 {
+                                    width: 180px;
+                                    width: 100%;
+                                    &.on{
+                                        transition: all 0.3s ease-in-out;
+                                        height: 1209px;   
+                                        opacity: 1; 
+                                        overflow: visible;  // 모든 서브메뉴는 오버플로우 숨김
+                                                            // 그러나 서브5 서브서브가 있어서 보여라
+                                    }
+                                }
+                                &.sub6.on {  // 서브4 공용
+                                    transition: all 0.3s ease-in-out;
+                                    height: 1942.620px; 
+                                }
+                                &.sub7.on {  // 서브4 공용
+                                    transition: all 0.3s ease-in-out;
+                                    height: 1162.620px; 
+                                }
+                                .container {
+                                    width: 100%;
+                                    max-width: 15px + 1140px + 15px;
+                                    margin: 0 auto;
+
+                                    // 서브1 ul
+                                    ul.sub1-ul {
+                                        width: 100%;
+                                        display: flex;
+                                        flex-flow: row wrap;
+                                        padding: 30px 0;
+                                        padding: 0;
+                                        > li {
+                                            width: calc(100% / 4);
+                                            width: 100%;
+                                            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                                            &:first-child{
+                                                 border-top: 1px solid rgba(255, 255, 255, 0.1);
+                                            }
+                                            > a {
+                                                display: block;
+                                                width: calc(100% - 15px - 15px);
+                                                width: 100%;
+                                                margin: 0 15px;
+                                                margin: 0;
+                                                padding: 30px 0;
+                                                padding: 13px 0;
+                                                text-align: center;
+                                                text-align: left;
+                                                background: #171717;
+                                                img {                                                    
+                                                    width: 100%;
+                                                    transition: transform 0.3s;
+                                                    display: none;
+                                                }                                        
+                                                strong {
+                                                    font-size: 13px;
+                                                    font-weight: 500;
+                                                    color: #fff;
+                                                    padding-top: 25px;
+                                                    padding-top: 0;
+                                                    margin-left: 20px;
+                                                    display: block;
+                                                    transition: opacity 0.3s;
+                                                }
+                                                &:hover {
+                                                    img {
+                                                        transform: scale(0.95);
+                                                    } 
+                                                    strong {
+                                                        opacity: 0.6;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    // 서브2 2-1 4칸  2-2 3칸
+                                    .sub2-row1 {
+                                        width: 100%;
+                                        padding: 60px 0 30px 0;
+                                        padding: 0;
+                                        > ul {
+                                            width: 100%;
+                                            display: flex;
+                                            flex-flow: row wrap;
+                                            > li {
+                                                width: calc(100% / 4);
+                                                width: calc(100% / 1);
+                                                border-right: 1px solid #333;
+                                                border-right: 0;
+                                                &:last-child {
+                                                    border-right: 0;                                                
+                                                }
+                                                > dl {
+                                                    width: calc(100% - 30px);
+                                                    margin: 0 15px;
+                                                    padding: 10px 0;
+                                                    > dt {
+                                                        width: 100%;  
+                                                        padding-bottom: 12px;                                                  
+                                                        strong {
+                                                            color: #fff;
+                                                        }
+                                                    }
+                                                    > dd {                                                        
+                                                        padding: 9px 0;
+                                                        border-top: 1px solid rgba(255, 255, 255, 0.1);                                                     
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    .sub2-row2 {
+                                        display: none;
+                                    }
+
+                                    .sub3-ul {
+                                        width: 100%;
+                                        display: flex;
+                                        padding: 60px 0;
+                                        padding: 0;
+                                        flex-flow: row wrap;
+                                        > li {
+                                            width: calc(100% / 4);
+                                            width: calc(100% / 1);
+                                            border-right: 1px solid #303030;
+                                            border-right: 0;
+                                            padding: 0 15px;
+                                            &:nth-child(1) {
+                                                dl {
+                                                    padding: 15px 0;
+                                                    dt {
+                                                        padding-bottom: 12px;
+                                                        strong {
+                                                            font-size: 13px;
+                                                            color: #fff; 
+                                                            font-weight: 500;
+                                                            
+                                                        }                                                    
+                                                    }
+                                                    dd {
+                                                        padding: 9px 0;
+                                                        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                                                        &:first-child {
+                                                            border-top: 1px solid rgba(255, 255, 255, 0.1);
+                                                        }
+                                                        a {
+                                                            img {                                                            
+                                                                width: 32px;
+                                                                height: 32px;
+                                                                border-radius: 50%;
+                                                            }
+                                                            span {
+                                                                color: #8d8d8d;
+                                                                font-size: 12px;
+                                                                font-weight: 500;
+                                                                transition: color 0.3s;
+                                                                margin-left: 15px;
+                                                            }
+                                                            &:hover {
+                                                            span {
+                                                                    color: #fff;
+                                                                } 
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                            &:nth-child(2) {                                            
+                                                dl {
+                                                    width: 100%;
+                                                    padding: 15px 0;
+                                                    dt {
+                                                        padding-bottom: 12px;
+                                                        strong {
+                                                            font-size: 13px;
+                                                            color: #fff; 
+                                                            font-weight: 500;                                                        
+                                                        }   
+                                                    }
+                                                    dd {
+                                                        width:100%;
+                                                        padding: 15px;
+                                                        background: #232323;
+                                                        margin: 15px 0;
+                                                        display: flex;
+                                                        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                                                        &:first-child {
+                                                            border-top: 1px solid rgba(255, 255, 255, 0.1);
+                                                        }
+                                                        .left {
+                                                            width: 42px;
+                                                            a {
+                                                                display: block;
+                                                                width: 100%;
+                                                                img {
+                                                                    width: 100%;
+                                                                }
+                                                            }
+                                                        }
+                                                        .right {
+                                                            padding-left: 15px;
+                                                            width: calc(100% - 42px);
+                                                            ul {
+                                                                width: 100%;
+                                                                li {
+                                                                    width: 100%;
+                                                                    line-height: 120%;
+                                                                    a {
+                                                                        display: block;
+                                                                        width: 100%;
+                                                                        font-size: 12px;
+                                                                        color: #8d8d8d;
+                                                                        transition: color 0.3s;
+                                                                        &:hover {
+                                                                            color: #fff;
+                                                                        }
+                                                                    }
+                                                                    span {
+                                                                    color: #fd9d38;
+                                                                    font-size: 12px;
+                                                                    }
+                                                                    em {
+                                                                        color: #8d8d8d;
+                                                                        font-size: 11px;
+                                                                        text-decoration: line-through;
+                                                                    }
+                                                                    strong {
+                                                                        color: #8d8d8d;
+                                                                        font-size: 11px;
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            &:nth-child(3),
+                                            &:nth-child(4) {
+                                                a {
+                                                    img {
+                                                        display: none;
+                                                    }                                                   
+                                                }
+                                            }
+                                        }
+                                    }    
+
+                                    .sub4-ul {
+                                        display: flex;
+                                        flex-flow: row wrap;
+                                        padding: 60px 0;
+                                        padding: 0;
+                                        > li {
+                                            width: calc(100% / 4);
+                                            width: calc(100% / 1);
+                                            padding: 0 15px;
+                                            border-right: 1px solid #303030;
+                                            border-right: 0;
+                                            &:last-child {
+                                                border-right: 0;
+                                            }
+
+                                            dl {
+                                                width: 100%;
+                                                padding: 15px 0;
+                                                dt {
+
+                                                    strong {
+                                                        font-size: 13px;
+                                                        color: #fff; 
+                                                        font-weight: 500;   
+                                                    }
+                                                }
+                                                dd  {
+                                                    width: 100%;
+                                                    padding: 13px 0;
+                                                    border-top: 1px solid rgba(255, 255, 255, 0.1);                                                    
+                                                    a {
+                                                        width: 100%;
+                                                        display: block;
+                                                        font-size: 12px;
+                                                        color: #8d8d8d;
+                                                        transition: color 0.3s;
+                                                        &:hover {
+                                                            color: #fff;
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            > a {
+                                                width: 100%;
+                                                display: block;
+                                                padding: 0 15px;
+                                                img {
+                                                    display: none;
+                                                    width: 100%;
+                                                    transition: all 0.3s;
+                                                }
+                                                &:hover {
+                                                    img {
+                                                        filter: brightness(70%);
+                                                        transform: scale(0.95);
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    .sub5-ul {
+                                        width: 100%;
+                                        padding: 20px 0;
+                                        > li {
+                                            width: 100%;
+                                            padding: 13px 0;
+                                            position: relative;
+                                            border-top: 1px solid rgba(255, 255, 255, 0.1);
+                                            background: #191919;
+                                            &:first-child {
+                                                border-top: 0;
+                                            }
+                                            > a{
+                                                display: flex;
+                                                width: 100%;
+                                                padding: 0 22px;
+                                                font-size: 12px;
+                                                color: #8d8d8d;
+                                                transition: color 0.3s;
+                                                &:hover {
+                                                    color: #fff;
+                                                }
+                                            }
+                                            &.sub-sub-line {
+                                                a{ 
+                                                    justify-content: space-between;
+                                                    i {
+                                                        display: none;
+                                                    }
+                                                }
+                                            }
+
+                                            .sub-sub {
+                                                background: #141414;                                        
+                                                background: #212121;                                   
+                                                width: 180px;
+                                                width: 100%;
+                                                position: absolute;
+                                                position: relative;
+                                                top: -20px;
+                                                top: 0;
+                                                left: 100%;
+                                                left: 0;
+                                                display: none;
+                                                display: block;
+                                                margin-left: 1px;
+                                                margin-left: 0;
+                                                margin:15px 0;
+                                                &.sub5-sub1.on {display: block;}
+                                                &.sub5-sub2.on {display: block;}
+                                                &.sub5-sub3.on {display: block;}
+                                                .container {
+                                                    width: 100%;
+                                                    > ul {
+                                                        width: 100%;
+                                                        padding: 20px 0;                                                        
+                                                        padding: 5px 0;                                                        
+                                                        > li {
+                                                            width: 100%;
+                                                            padding: 9px 0;
+                                                            padding: 13px 0;
+                                                            border-bottom: 1px solid rgba(255, 255, 255, 0.1);                                                            
+                                                            &:last-child {
+                                                                border-bottom: 0;
+                                                            }
+                                                            > a {
+                                                                display: block;
+                                                                width: 100%;
+                                                                font-size: 12px;
+                                                                color: #8d8d8d;
+                                                                transition: color 0.3s;
+                                                                padding: 0 22px;                                                               
+                                                                &:hover {
+                                                                    color: #fff;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        } 
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    &.on {
+                        height: 50px * 7; // 메인메뉴 7줄 350픽셀 높이 고정
+                        // height: 100vh;
+                    }
+                }
+                .mobile-btn {
+                    display: block;
+                }
+            }
+            .right {
+                #aside {
+                    ul {
+                        li {
+                            &:nth-child(3){
+                                display: none;
+                            }
+
+                        }  
+                    }
+                }
+            }
+         }
+    }
+}

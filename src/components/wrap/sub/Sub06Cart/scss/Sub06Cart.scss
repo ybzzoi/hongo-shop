@@ -1,0 +1,311 @@
+#sub06Cart {
+    width: 100%;
+    height: auto;
+    margin-top: 70px;
+    background: #fff;
+    #section1 {
+        width: 100%;
+        padding: 0 0 150px 0;
+        .container {
+            width: 100%;
+            .top-title {
+                width: 100%;
+                height: 60px;
+                background: #232323;
+                display: flex;
+                align-items: center;
+                .title-container {
+                    width: 100%;
+                    max-width: 1140px;
+                    margin: 0 auto;
+                    display: flex;
+
+                    h2 {
+                        font-size: 16px;
+                        font-weight: 600;
+                        color: #fff;
+                        text-transform: uppercase;
+                        text-align: left;
+                        width:auto;
+                        margin: 0 auto 0 0;
+                    }
+                    span{
+                        margin: 0 0 0 auto;
+                        font-size: 12px;
+                        a {
+                            color: #999;
+                            transition: color 0.3s;
+                            font-weight: 600;
+                            i {
+                                color: #fff;
+                                font-size: 12px;
+                            }
+                            &:hover {
+                                em {
+                                    color: #fff;
+                                }
+                            }
+                        }
+                        i {
+                            color: #999;
+                            margin: 0 12px;
+                        }
+                        em {
+                            color: #999;
+                        }
+                    }
+                }
+            }         
+            .content {
+                max-width: 1140px;
+                margin: 0 auto;
+                padding: 80px 0 150px 0;
+                display: flex;
+                align-items: center;    // 결재박스 가운데
+                align-items: flex-end;  // 결재박스 아래
+                align-items: baseline;  // 결재박스 위
+                align-items: flex-start;// 결재박스 위
+                > .left {
+                    width: calc(100% - 380px);
+                    margin-right: 70px;
+                    .header {
+                        width: 100%;
+                        height: 70px;
+                        display: flex;
+                        align-items: center;                        
+                        border-bottom: 1px solid #ddd;
+                        ul {
+                            width: 100%;
+                            display: flex;
+                            li {
+
+                                h2 {
+                                    font-size: 16px;
+                                    font-weight: 500;
+                                    color: #000;
+                                    padding-left: 30px;
+                                }
+                                &.col1 {
+                                    width: 4%x;                      
+                                }
+                                &.col2 {
+                                    width: 16%;
+                                }
+                                &.col3 {
+                                    width: 31%;
+                                }
+                                &.col4 {
+                                    width: 16%;
+                                }
+                                &.col5 {
+                                    width: 17%;
+                                }
+                                &.col6 {
+                                    width: 16%;
+                                }
+                            }
+                        }
+                    }
+                    .main {
+                        width: 100%;
+                        ul.cart-list {
+                            width: 100%;
+                            li.row {
+                                width: 100%;                            
+                                padding: 30px 0;
+                                border-bottom: 1px solid #eee;
+                                &:last-child {
+                                    border-bottom: 0;
+                                }
+                                ul {
+                                    width: 100%;
+                                    display: flex;   
+                                    align-items: center;                                 
+                                    li {
+                                        a {
+                                            i {}
+                                            img {
+                                                width: 75px;
+                                            }
+                                        }
+                                        h4 {
+
+                                            a {
+                                                transition: all 0.3s;
+                                                &:hover {
+                                                    color: #c00;
+                                                }
+                                            }
+                                        }
+                                        > em {}
+
+                                        .number-box {
+                                            width: 65px;
+                                            height: 40px;
+                                            border: 1px solid #ccc;
+                                            background: #fff;
+                                            position: relative;
+                                            input {
+                                              width: 100%;
+                                              height: 100%;
+                                              padding-right: 22px;  
+                                              border: 0;
+                                              text-align: center;
+                                              &:focus {
+                                                outline: 0;
+                                              }
+                                            }
+                                            button{
+                                                position: absolute;
+                                                right: 1px;                                                
+                                                width: 20px;
+                                                height: 19px;
+                                                border:0;
+                                                background: #fff;
+                                                border-left: 1px solid #ccc;
+                                                font-size: 15px;
+                                                color:#000;
+                                                font-weight: 500;
+                                                cursor: pointer;
+                                                
+                                                &:hover {
+                                                    background: #eee;
+                                                }
+                                                &:first-child {
+                                                    top: 1px;
+                                                }
+                                                &:last-child {
+                                                    bottom: 1px;
+                                                    border-top: 1px solid #ccc;
+                                                    font-size: 17px;
+                                                }
+                                            }
+                                        }
+
+                                        h3 {
+                                            em {
+
+                                            }
+                                        }
+
+
+                                        &.col1 {
+                                            width: 4%;                      
+                                        }
+                                        &.col2 {
+                                            width: 16%;
+                                        }
+                                        &.col3 {
+                                            width: 31%;
+                                        }
+                                        &.col4 {
+                                            width: 16%;
+                                        }
+                                        &.col5 {
+                                            width: 17%;
+                                        }
+                                        &.col6 {
+                                            width: 16%;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        .empty {
+                            width: 100%;
+                            font-size: 17px;
+                            color:#999;
+                            height: 300px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                        }
+                    }
+                    .footer {
+                        width: 100%;
+                        height: 70px;
+                        display: flex;
+                        align-items: center;
+                        border-top: 1px solid #ddd;
+                        border-bottom: 1px solid #ddd;
+                        justify-content: flex-end;
+                        button {
+                            border: 0;
+                            background: 0;
+                            font-size: 14px;
+                            font-weight: 600;
+                            color: #444;
+                            cursor: pointer;
+                            &:last-child {
+                                margin-left:40px;
+                            }
+                            &:hover {
+                                color: #c00;
+                            }
+                        }
+                    }
+                }
+                > .right {
+                    width: 380px;
+                    background: #f7f7f7;
+                    padding: 50px;        
+                    .title-box {                        
+                        h2 {
+                            font-size: 20px;
+                            font-weight: 500;
+                        }
+                    }
+                    .contents-box {
+                        padding: 40px 0;
+                        ul {
+                            li {
+                                display: flex;
+                                justify-content: space-between;
+                                padding: 20px 0;
+                                border-bottom: 1px solid #ddd;
+                                div {
+                                    width: 50%;
+                                    color: #444;
+                                    &.col1 {
+                                        text-align: left;
+                                        h3 {
+                                            font-size: 16px;
+                                            width: 100%;
+                                        }
+                                    }
+                                    &.col2 {
+                                        text-align: right;
+                                        h4 {
+                                            width: 100%;
+                                            font-size: 16px;
+                                        }
+                                        p {
+                                            width: 100%;
+                                            font-size: 11px;
+                                            color: #999;
+                                            padding-top: 5px;                                            
+                                            text-align: right;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .button-box {
+                        width: 100%;                        
+                        button {
+                            width: 100%;
+                            height: 60px;
+                            background: #333;
+                            color: #fff;
+                            font-size: 17px;
+                            font-size: 500;
+                            cursor: pointer;
+                            border-radius: 3px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

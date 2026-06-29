@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Single Page Apps for GitHub Pages</title>
+    <script type="text/javascript">
+      
+      var pathSegmentsToKeep = 0;
+      var url = window.location;
+      url.replace(
+        url.protocol + '//' + url.hostname + (url.port ? ':' + url.port : '') +
+        url.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+        url.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+        (url.search ? '&' + url.search.slice(1).replace(/&/g, '~and~') : '') +
+        url.hash
+      );
+
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
